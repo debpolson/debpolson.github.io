@@ -205,3 +205,33 @@ body {
     font-size: 1.8rem;
 }
 }
+
+/* Playable */
+.playable a {
+    padding: 4px 48px;
+    background-color: var(--tomato);
+    padding: 0px 32px;
+    transition: 0.2s ease transform;
+    gap:80px;
+    flex-direction: row !important;
+    display: flex !important;
+    width: fit-content ;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 24px;
+}
+
+.playable h2 {
+    font-family: var(--font-display);
+    color: var(--cream);
+}
+
+.playable img {
+   max-width: 40px;
+   aspect-ratio: square;
+}
+
+.playable:hover a {
+   transform: translateY(-2px);
+       transition: 0.2s ease transform;
+}

@@ -7,7 +7,7 @@ work-type: "Simulation"
 categories: [social, environmental]
 year: 2026
 post-date: 2026-09
-layout: project
+layout: playable
 
 preview-image: /assets/Images/Work/CircularSim/CircularSimSreenShot.png
 media:  /assets/Images/Work/CircularSim/CircularSimSreenShot.png
@@ -18,9 +18,10 @@ credits:
 - Deb Polson - Lead Research
 - Charlotte Galvin - UI Design
 
-
+playable: https://scenario-analysis-app.vercel.app/
+message: Try the
 ---
-A new and unique interactive simulation tool for people to experiment with the impacts of proven  interventions strategies on local plastics production cycles.
+A new and unique interactive simulation tool for people to experiment with the impacts of proven interventions strategies on local plastics production cycles.
 
 **Players within the plastics recycling ecosystem can:**
 1. MAP: simply map a current or speculative product cycle 
