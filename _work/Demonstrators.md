@@ -9,8 +9,8 @@ year: 2026
 post-date: 2026-08
 layout: project
 
-preview-image: /assets/Images/Work/Demostrators/EngineeringLab.jpeg
-media:  /assets/Images/Work/Demostrators/EngineeringLab.jpeg
+preview-image: /assets/Images/Work/Demonstrators/EngineeringLab.jpeg
+media:  /assets/Images/Work/Demonstrators/EngineeringLab.jpeg
 
 subheading: Taking project results from research labs to industrial realities 
 credits:

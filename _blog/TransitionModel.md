@@ -3,7 +3,7 @@ title: "My Dream PC @ Replaying Japan"
 permalink: MyDreamPCReplayingJapan
 
 categories: [news]
-date: 2025-09-08
+date: 2030-09-08
 layout: blog
 
 preview-image-1: /assets/Images/Work/MyDreamPC/MyDreamPC.png
